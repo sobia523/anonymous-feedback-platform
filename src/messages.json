@@ -1,0 +1,12 @@
+[
+    {
+        "title": "Welcome",
+        "content": "Welcome to our application!",
+        "received": "10 minutes ago"
+    },
+    {
+        "title": "Update",
+        "content": "We have new features.",
+        "received": "2 hours ago"
+    }
+]
